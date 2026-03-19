@@ -1,0 +1,15 @@
+{
+  "name": "devmind-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build needed for Vercel Functions'",
+    "dev": "node api/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "openai": "^4.0.0"
+  }
+}

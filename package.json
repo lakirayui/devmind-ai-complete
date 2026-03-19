@@ -1,0 +1,9 @@
+{
+  "name": "devmind-ai-complete",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "packageManager": "pnpm@9.1.0"
+}
